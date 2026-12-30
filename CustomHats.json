@@ -4647,6 +4647,36 @@
             "climbresource": "CPSupergirl_climb.png",
             "reshasha": "5eb883c3db34f3790e4ac5839ae29d2a",
             "reshashc": "d4f5fd7ad1590131f5c7b1384baa1b32"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Harry",
+            "package": "Crewplay",
+            "resource": "CPHarry.png",
+            "climbresource": "CPHarry_climb.png",
+            "reshasha": "d47e450cd08d4c09b0ace908ae47aee8",
+            "reshashc": "8fbb3a83122bc1ef2faf2c14fe619f8c"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Hermine",
+            "package": "Crewplay",
+            "resource": "CPHermine.png",
+            "climbresource": "CPHermine_climb.png",
+            "reshasha": "8f19be37fb0bcdd60460aaf517d258c8",
+            "reshashc": "aad5542333c4a8c0e435915cd1397a88"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Ron",
+            "package": "Crewplay",
+            "resource": "CPRon.png",
+            "climbresource": "CPRon_climb.png",
+            "reshasha": "9417ba7591eed6f727d82873279500f6",
+            "reshashc": "272f467a85e30dadaa1b91e210dedf9a"
         }
    
     ],
@@ -4738,6 +4768,30 @@
             "climbresource": "CPSupergirlBack.png",
             "reshasha": "77e6ecd861cd7fd96323f1bc22c37a16",
             "reshashc": "0099d9a1414ed0a026364314ad63dae9"
+        },
+        {
+            "key": "Harry",
+            "name": "Crewplay Harry",
+            "resource": "CPHarrySuit.png",
+            "climbresource": "CPHarryBack.png",
+            "reshasha": "07311bb8ec29a9841e8983888c9293bb",
+            "reshashc": "303460e4caccce3efc6c107a60aef595"
+        },
+        {
+            "key": "Hermine",
+            "name": "Crewplay Hermine",
+            "resource": "CPHermineSuit.png",
+            "climbresource": "CPHermineBack.png",
+            "reshasha": "0cc29fe6306125298cbbc13c062fa7eb",
+            "reshashc": "ede9557642e4cea68ada611e1ab17f8b"
+        },
+        {
+            "key": "Ron",
+            "name": "Crewplay Ron",
+            "resource": "CPRonSuit.png",
+            "climbresource": "CPRonBack.png",
+            "reshasha": "db9925ce7f50afeb5e67feefb4bec0cb",
+            "reshashc": "be2a9f4ffa36951124b1c4d0d7945ba2"
         }
     ]
 }
