@@ -4625,8 +4625,8 @@
             "package": "Crewplay",
             "resource": "CPBatman.png",
             "climbresource": "CPBatman_climb.png",
-            "reshasha": "c80773c31ea1508f84a158031f3bfa0c",
-            "reshashc": "4d08b67c48eee821521fc5d476d478d8"
+            "reshasha": "b578b45c201a865c9b05f0c0d14b85ab",
+            "reshashc": "692b9fb6d88da6592b8be3f1cb9312c7"
         },
         {
             "author": "Crewplay",
@@ -4635,8 +4635,8 @@
             "package": "Crewplay",
             "resource": "CPFlash.png",
             "climbresource": "CPFlash_climb.png",
-            "reshasha": "adc379299948780ae39b4e6d82f3f7a3",
-            "reshashc": "ae6c0857fab437403e6b45be33ad5ef8"
+            "reshasha": "322951fb600931608e1e753dc7cfdc8e",
+            "reshashc": "6d15d8fdf82071c17cb16cf469c78461"
         },
         {
             "author": "Crewplay",
@@ -4645,8 +4645,8 @@
             "package": "Crewplay",
             "resource": "CPSupergirl.png",
             "climbresource": "CPSupergirl_climb.png",
-            "reshasha": "8961b8e1ebe892901809a020e8b71166",
-            "reshashc": "a137765f8f0eee312f5c89ee83b64aa7"
+            "reshasha": "5eb883c3db34f3790e4ac5839ae29d2a",
+            "reshashc": "d4f5fd7ad1590131f5c7b1384baa1b32"
         }
    
     ],
