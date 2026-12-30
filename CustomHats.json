@@ -4539,6 +4539,14 @@
             "author": "Fluse"
         },
         {
+            "tags": [
+                "detektiv",
+                "detective",
+                "sherlock",
+                "krimi",
+                "lupe",
+                "mütze"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Detektiv",
@@ -4549,6 +4557,13 @@
             "reshashc": "fed220d40aa95213d7e7e8fef061fda5"
         },
         {
+            "tags": [
+                "ermittler",
+                "inspektor",
+                "inspector",
+                "krimi",
+                "hut"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Ermittler",
@@ -4559,6 +4574,13 @@
             "reshashc": "47931e102697264c09af5737e0de23eb"
         },
         {
+            "tags": [
+                "gangster",
+                "mafia",
+                "anzug",
+                "fedora",
+                "hut"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Gangster",
@@ -4569,6 +4591,13 @@
             "reshashc": "011aab2665a6cd7dfb7d71bf2446050d"
         },
         {
+            "tags": [
+                "butler",
+                "diener",
+                "anzug",
+                "fliege",
+                "elegant"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Butler",
@@ -4579,6 +4608,13 @@
             "reshashc": "9d9fbbed7f2914a2a859c28f780f1c15"
         },
         {
+            "tags": [
+                "sprayer",
+                "graffiti",
+                "streetwear",
+                "cap",
+                "cappy"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Sprayer",
@@ -4589,6 +4625,14 @@
             "reshashc": "295812a49abce23ee0913325d08c0009"
         },
         {
+            "tags": [
+                "kapitän",
+                "kapitaen",
+                "captain",
+                "marine",
+                "mütze",
+                "schiff"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Kapitän",
@@ -4599,6 +4643,13 @@
             "reshashc": "ecfadaddd8d0fec482842b02e7cd44af"
         },
         {
+            "tags": [
+                "kutte",
+                "kapuze",
+                "umhang",
+                "robe",
+                "hood"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Kutte",
@@ -4609,6 +4660,14 @@
             "reshashc": "9a05839f5410fd7c11590523f7bee1bf"
         },
         {
+            "tags": [
+                "gentleman",
+                "loid",
+                "zylinder",
+                "hut",
+                "kristall",
+                "anzug"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Gentleman Loid",
@@ -4619,6 +4678,16 @@
             "reshashc": "c8dd4107cb29f222782f03074a39b78c"
         },
         {
+            "tags": [
+                "dc",
+                "superheld",
+                "superhero",
+                "bruce wayne",
+                "fledermaus",
+                "gotham",
+                "maske",
+                "schwarz"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Batman",
@@ -4629,6 +4698,15 @@
             "reshashc": "09a65bab95b2f7b627aed5327279b21d"
         },
         {
+            "tags": [
+                "dc",
+                "superheld",
+                "superhero",
+                "the flash",
+                "barry allen",
+                "blitz",
+                "rot"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Flash",
@@ -4639,6 +4717,15 @@
             "reshashc": "e304289d3f02d7e33a7513e9c53cccbc"
         },
         {
+            "tags": [
+                "dc",
+                "superheld",
+                "superheldin",
+                "superhero",
+                "kara",
+                "blond",
+                "umhang"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Supergirl",
@@ -4649,6 +4736,15 @@
             "reshashc": "a6cf0d342b7f98a779b51397a4dc658d"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "gryffindor",
+                "schüler",
+                "zauberer",
+                "brille",
+                "blitznarbe"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Harry",
@@ -4659,6 +4755,17 @@
             "reshashc": "8fbb3a83122bc1ef2faf2c14fe619f8c"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "gryffindor",
+                "schülerin",
+                "hexe",
+                "hermione",
+                "granger",
+                "buch",
+                "hand"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Hermine",
@@ -4669,6 +4776,16 @@
             "reshashc": "aad5542333c4a8c0e435915cd1397a88"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "gryffindor",
+                "schüler",
+                "zauberer",
+                "weasley",
+                "rothaarig",
+                "pullover"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Ron",
@@ -4679,6 +4796,15 @@
             "reshashc": "272f467a85e30dadaa1b91e210dedf9a"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "slytherin",
+                "schüler",
+                "zauberer",
+                "blond",
+                "schlange"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Draco Malfoy",
@@ -4689,6 +4815,17 @@
             "reshashc": "e865d51aea1eea55477fea571b2021c4"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "zauberer",
+                "schulleiter",
+                "professor",
+                "bart",
+                "zauberstab",
+                "hand",
+                "wand"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Albus Dumbledore",
@@ -4699,6 +4836,18 @@
             "reshashc": "32f546e319a4dc6e3433e275321ff2db"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "slytherin",
+                "professor",
+                "zauberer",
+                "zaubertränke",
+                "zauberstab",
+                "hand",
+                "wand",
+                "schwarz"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Severus Snape",
@@ -4709,6 +4858,18 @@
             "reshashc": "5cbf0f22b21103ee47ea6947bf81e270"
         },
         {
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "slytherin",
+                "tom riddle",
+                "dunkler lord",
+                "zauberer",
+                "zauberstab",
+                "hand",
+                "wand",
+                "schwarz"
+            ],
             "author": "Crewplay",
             "bounce": true,
             "name": "Crewplay Lord Voldemort",
@@ -4724,6 +4885,16 @@
         {
             "key": "Detektiv",
             "name": "Crewplay Detektiv",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "detektiv",
+                "detective",
+                "sherlock",
+                "krimi",
+                "lupe",
+                "mütze"
+            ],
             "resource": "CPDetektivSuit.png",
             "climbresource": "CPDetektivBack.png",
             "reshasha": "b81061484ba273ba0a9421e66d2df1be",
@@ -4732,6 +4903,15 @@
         {
             "key": "Ermittler",
             "name": "Crewplay Ermittler",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "ermittler",
+                "inspektor",
+                "inspector",
+                "krimi",
+                "hut"
+            ],
             "resource": "CPErmittlerSuit.png",
             "climbresource": "CPErmittlerBack.png",
             "reshasha": "05a977cf3b994a3f61c7832cca1e569f",
@@ -4740,6 +4920,15 @@
         {
             "key": "Gangster",
             "name": "Crewplay Gangster",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "gangster",
+                "mafia",
+                "anzug",
+                "fedora",
+                "hut"
+            ],
             "resource": "CPGangsterSuit.png",
             "climbresource": "CPGangsterBack.png",
             "reshasha": "22580f089bd8c00243f73138a185f286",
@@ -4748,6 +4937,15 @@
         {
             "key": "Butler",
             "name": "Crewplay Butler",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "butler",
+                "diener",
+                "anzug",
+                "fliege",
+                "elegant"
+            ],
             "resource": "CPButlerSuit.png",
             "climbresource": "CPButlerBack.png",
             "reshasha": "7316515cf9c02bbaa3eb87cfadf982c5",
@@ -4756,6 +4954,15 @@
         {
             "key": "Sprayer",
             "name": "Crewplay Sprayer",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "sprayer",
+                "graffiti",
+                "streetwear",
+                "cap",
+                "cappy"
+            ],
             "resource": "CPSprayerSuit.png",
             "climbresource": "CPSprayerBack.png",
             "reshasha": "157333c354a985120b5f979ee21c4f03",
@@ -4764,6 +4971,16 @@
         {
             "key": "Captain",
             "name": "Crewplay Kapitän",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "kapitän",
+                "kapitaen",
+                "captain",
+                "marine",
+                "mütze",
+                "schiff"
+            ],
             "resource": "CPCaptainSuit.png",
             "climbresource": "CPCaptainBack.png",
             "reshasha": "031731581574f5b57629b6590625ca26",
@@ -4772,6 +4989,15 @@
         {
             "key": "Crewplay",
             "name": "Crewplay Kutte",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "kutte",
+                "kapuze",
+                "umhang",
+                "robe",
+                "hood"
+            ],
             "resource": "CPCrewplaySuit.png",
             "climbresource": "CPCrewplayBack.png",
             "reshasha": "b6302b221a4d856ac7320a3fc79b7a94",
@@ -4780,6 +5006,16 @@
         {
             "key": "GentlemanLoid",
             "name": "Crewplay Gentleman Loid",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "gentleman",
+                "loid",
+                "zylinder",
+                "hut",
+                "kristall",
+                "anzug"
+            ],
             "resource": "CPGentlemanLoidSuit.png",
             "climbresource": "CPGentlemanLoidBack.png",
             "reshasha": "3b58705234890096369087d69c6a8573",
@@ -4788,6 +5024,18 @@
         {
             "key": "Batman",
             "name": "Crewplay Batman",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "dc",
+                "superheld",
+                "superhero",
+                "bruce wayne",
+                "fledermaus",
+                "gotham",
+                "maske",
+                "schwarz"
+            ],
             "resource": "CPBatmanSuit.png",
             "climbresource": "CPBatmanBack.png",
             "reshasha": "b086b3a18e7bee70f0f1d373dcc9dcda",
@@ -4796,6 +5044,17 @@
         {
             "key": "Flash",
             "name": "Crewplay Flash",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "dc",
+                "superheld",
+                "superhero",
+                "the flash",
+                "barry allen",
+                "blitz",
+                "rot"
+            ],
             "resource": "CPFlashSuit.png",
             "climbresource": "CPFlashBack.png",
             "reshasha": "d43bc2ec19eab28d039f05c477bd2207",
@@ -4804,6 +5063,17 @@
         {
             "key": "Supergirl",
             "name": "Crewplay Supergirl",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "dc",
+                "superheld",
+                "superheldin",
+                "superhero",
+                "kara",
+                "blond",
+                "umhang"
+            ],
             "resource": "CPSupergirlSuit.png",
             "climbresource": "CPSupergirlBack.png",
             "reshasha": "7ab808e453d0e2d7f635be8f55c8adea",
@@ -4812,6 +5082,17 @@
         {
             "key": "Harry",
             "name": "Crewplay Harry",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "gryffindor",
+                "schüler",
+                "zauberer",
+                "brille",
+                "blitznarbe"
+            ],
             "resource": "CPHarrySuit.png",
             "climbresource": "CPHarryBack.png",
             "reshasha": "2537a8ec758ad90329c66004b7af2a15",
@@ -4820,6 +5101,19 @@
         {
             "key": "Hermine",
             "name": "Crewplay Hermine",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "gryffindor",
+                "schülerin",
+                "hexe",
+                "hermione",
+                "granger",
+                "buch",
+                "hand"
+            ],
             "resource": "CPHermineSuit.png",
             "climbresource": "CPHermineBack.png",
             "reshasha": "d0aa607c9bbb388fbe680c86d6ce0798",
@@ -4828,6 +5122,18 @@
         {
             "key": "Ron",
             "name": "Crewplay Ron",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "gryffindor",
+                "schüler",
+                "zauberer",
+                "weasley",
+                "rothaarig",
+                "pullover"
+            ],
             "resource": "CPRonSuit.png",
             "climbresource": "CPRonBack.png",
             "reshasha": "c96ffd3bd9987425fdf18a06eab9554f",
@@ -4836,6 +5142,17 @@
         {
             "key": "DracoMalfoy",
             "name": "Crewplay Draco Malfoy",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "slytherin",
+                "schüler",
+                "zauberer",
+                "blond",
+                "schlange"
+            ],
             "resource": "CPDracoMalfoySuit.png",
             "climbresource": "CPDracoMalfoyBack.png",
             "reshasha": "e088af2f8f2e9c5b92351c2fb69c3f17",
@@ -4844,6 +5161,19 @@
         {
             "key": "AlbusDumbledore",
             "name": "Crewplay Albus Dumbledore",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "zauberer",
+                "schulleiter",
+                "professor",
+                "bart",
+                "zauberstab",
+                "hand",
+                "wand"
+            ],
             "resource": "CPAlbusDumbledoreSuit.png",
             "climbresource": "CPAlbusDumbledoreBack.png",
             "reshasha": "f9422d3a998a38cab5dd474e086c8d03",
@@ -4852,6 +5182,20 @@
         {
             "key": "SeverusSnape",
             "name": "Crewplay Severus Snape",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "slytherin",
+                "professor",
+                "zauberer",
+                "zaubertränke",
+                "zauberstab",
+                "hand",
+                "wand",
+                "schwarz"
+            ],
             "resource": "CPSeverusSnapeSuit.png",
             "climbresource": "CPSeverusSnapeBack.png",
             "reshasha": "8669988ce26bef6ee44b371ed2190198",
@@ -4860,6 +5204,20 @@
         {
             "key": "LordVoldemort",
             "name": "Crewplay Lord Voldemort",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "tags": [
+                "harry potter",
+                "hogwarts",
+                "slytherin",
+                "tom riddle",
+                "dunkler lord",
+                "zauberer",
+                "zauberstab",
+                "hand",
+                "wand",
+                "schwarz"
+            ],
             "resource": "CPLordVoldemortSuit.png",
             "climbresource": "CPLordVoldemortBack.png",
             "reshasha": "1a534a2bfea69d29498122d590403e62",
