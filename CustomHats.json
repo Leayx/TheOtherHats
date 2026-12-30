@@ -4750,7 +4750,7 @@
             "name": "Crewplay Batman",
             "resource": "CPBatmanSuit.png",
             "climbresource": "CPBatmanBack.png",
-            "reshasha": "9977a02416e9676d85e0b0a9a5d014a4",
+            "reshasha": "b086b3a18e7bee70f0f1d373dcc9dcda",
             "reshashc": "735528f37de405172d3f5da0611070fe"
         },
         {
@@ -4758,7 +4758,7 @@
             "name": "Crewplay Flash",
             "resource": "CPFlashSuit.png",
             "climbresource": "CPFlashBack.png",
-            "reshasha": "a4f1ddbb886e57d805ad953e844eaa81",
+            "reshasha": "d43bc2ec19eab28d039f05c477bd2207",
             "reshashc": "0f020b227fe763a769370c20a593ae39"
         },
         {
@@ -4766,7 +4766,7 @@
             "name": "Crewplay Supergirl",
             "resource": "CPSupergirlSuit.png",
             "climbresource": "CPSupergirlBack.png",
-            "reshasha": "908ca64e4a0b3e67f0fd57317ef43a5b",
+            "reshasha": "7ab808e453d0e2d7f635be8f55c8adea",
             "reshashc": "5a4793845ebc0e869cb03f2efb7a7fc7"
         },
         {
@@ -4774,7 +4774,7 @@
             "name": "Crewplay Harry",
             "resource": "CPHarrySuit.png",
             "climbresource": "CPHarryBack.png",
-            "reshasha": "5cc73ee026019a1852dbfde12c29f086",
+            "reshasha": "2537a8ec758ad90329c66004b7af2a15",
             "reshashc": "82ebdf9ece48ba3c9abc12f2e65c033f"
         },
         {
@@ -4782,7 +4782,7 @@
             "name": "Crewplay Hermine",
             "resource": "CPHermineSuit.png",
             "climbresource": "CPHermineBack.png",
-            "reshasha": "683cfdc364eb07660335a1ffe2a705a0",
+            "reshasha": "d0aa607c9bbb388fbe680c86d6ce0798",
             "reshashc": "ea9775705e09e70c74a8789ce855bc75"
         },
         {
@@ -4790,7 +4790,7 @@
             "name": "Crewplay Ron",
             "resource": "CPRonSuit.png",
             "climbresource": "CPRonBack.png",
-            "reshasha": "bb1c6375f15fc8084c51efbfd850e98f",
+            "reshasha": "c96ffd3bd9987425fdf18a06eab9554f",
             "reshashc": "a074ec307e637f3873d6d010d2192e1a"
         }
     ]
