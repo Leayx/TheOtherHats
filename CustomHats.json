@@ -4627,7 +4627,7 @@
             "resource": "CPDetektivSuit.png",
             "climbresource": "CPDetektivBack.png",
             "reshasha": "cdb5df4a808ad96475d0bf8bedddbd07",
-            "reshashc": "d47012bff5120372b7f4ae5b609c71ed"
+            "reshashc": "1a2f7588a089aaef4d760166d48d0e2f"
         },
         {
             "key": "Ermittler",
@@ -4635,7 +4635,7 @@
             "resource": "CPErmittlerSuit.png",
             "climbresource": "CPErmittlerBack.png",
             "reshasha": "e2f429b505541d5e8f6586b3a6ba6f34",
-            "reshashc": "fe81e2c9ff2d9cca0fc3568b4c29d78e"
+            "reshashc": "f8f4087889a39d6c8005675899e56809"
         },
         {
             "key": "Gangster",
@@ -4643,7 +4643,7 @@
             "resource": "CPGangsterSuit.png",
             "climbresource": "CPGangsterBack.png",
             "reshasha": "700fbd70f471d63aabfb25e2056b91e7",
-            "reshashc": "79a79e9a77f26b166cdd5aa1a4eaae66"
+            "reshashc": "89736f8be5c601ce264b96379c045d19"
         },
         {
             "key": "Butler",
@@ -4651,7 +4651,7 @@
             "resource": "CPButlerSuit.png",
             "climbresource": "CPButlerBack.png",
             "reshasha": "2a9a66bce7079ad32ebeda54960fcbeb",
-            "reshashc": "b828cc382c435426bf3a304e7718fbe8"
+            "reshashc": "5b490ac6b767cafcf5b2f7a96d7d8cd6"
         },
         {
             "key": "Sprayer",
@@ -4659,7 +4659,7 @@
             "resource": "CPSprayerSuit.png",
             "climbresource": "CPSprayerBack.png",
             "reshasha": "11e74b1e0c12a4637687f173cb23fa08",
-            "reshashc": "a0a7d7e804e00b7bdf59e4459dcb9fbd"
+            "reshashc": "4bc105c6bd2b0562a93dd2dfbf804d83"
         },
         {
             "key": "Captain",
@@ -4667,7 +4667,7 @@
             "resource": "CPCaptainSuit.png",
             "climbresource": "CPCaptainBack.png",
             "reshasha": "ff911412747797276055fb1122225e94",
-            "reshashc": "7d88ecd125f382d9e352c3c0cc4219a5"
+            "reshashc": "6a5d3a009f1e9d5a0ffa33e5e898e2cc"
         },
         {
             "key": "Crewplay",
@@ -4683,7 +4683,7 @@
             "resource": "CPGentlemanLoidSuit.png",
             "climbresource": "CPGentlemanLoidBack.png",
             "reshasha": "800d59249c122f71819f2f3b936c7c33",
-            "reshashc": "1c89969e65796958d343949c3d3622d6"
+            "reshashc": "ac10a966969abe29d76bdbe1743d5d0f"
         }
     ]
 }
