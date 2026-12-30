@@ -4537,7 +4537,153 @@
             "flipresource": "mymil_flip_adaptive.png",
             "reshashf": "eeebe5e8ca1093764d881fa3d17856e2",
             "author": "Fluse"
+        },
+            {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Detektiv",
+            "package": "Crewplay",
+            "resource": "CPDetektiv.png",
+            "climbresource": "CPDetektiv_climb.png",
+            "reshasha": "d29f14f1369298fce86b44d53f6804bb",
+            "reshashc": "a873f75b2f24831156ff122ad71b41b3"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Ermittler",
+            "package": "Crewplay",
+            "resource": "CPErmittler.png",
+            "climbresource": "CPErmittler_climb.png",
+            "reshasha": "4587469d2e1a9fa4781df26fdae6a50f",
+            "reshashc": "f82a24a8a4026f7cc1aa2dd350ddf063"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Gangster",
+            "package": "Crewplay",
+            "resource": "CPGangster.png",
+            "climbresource": "CPGangster_climb.png",
+            "reshasha": "84804059057876e204290414d8b54664",
+            "reshashc": "c93e6d6937159b913df8694cb8af8a91"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Butler",
+            "package": "Crewplay",
+            "resource": "CPButler.png",
+            "climbresource": "CPButler_climb.png",
+            "reshasha": "824fb1697bb8431b9f092ad50fe9abef",
+            "reshashc": "4c44a55104dbc64d5dc97ef4b7300e8c"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Sprayer",
+            "package": "Crewplay",
+            "resource": "CPSprayer.png",
+            "climbresource": "CPSprayer_climb.png",
+            "reshasha": "7f88a723e4d745b39042e0cc78ca3b13",
+            "reshashc": "1753fc46ee2b739ca09c5952b9ae5f9a"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Kapitän",
+            "package": "Crewplay",
+            "resource": "CPCaptain.png",
+            "climbresource": "CPCaptain_climb.png",
+            "reshasha": "ca99fc150abd006a0cc81abe8eaeca1e",
+            "reshashc": "08853b7a0c80918d7c988f4033f04bab"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Kutte",
+            "package": "Crewplay",
+            "resource": "CPCrewplay.png",
+            "climbresource": "CPCrewplay_climb.png",
+            "reshasha": "1dcab30e19c28510950764eda5b1c69d",
+            "reshashc": "bdbfb1980fa299dcf2837d0bb026a22b"
+        },
+        {
+            "author": "Crewplay",
+            "bounce": true,
+            "name": "Crewplay Gentleman Loid",
+            "package": "Crewplay",
+            "resource": "CPGentlemanLoid.png",
+            "climbresource": "CPGentlemanLoid_climb.png",
+            "reshasha": "3d014e78166c9cb55b51419dd6683fbf",
+            "reshashc": "4e06ce25fff749b1eeceb8e0a37ef567"
+        }
+   
+    ],
+    "skins": [
+        {
+            "key": "Detektiv",
+            "name": "Crewplay Detektiv",
+            "resource": "CPDetektivSuit.png",
+            "climbresource": "CPDetektivBack.png",
+            "reshasha": "0dc0ea5ba5c682a55527f7d44d730c74",
+            "reshashc": "851a8aa03acc84fd2478fe0d121f4de5"
+        },
+        {
+            "key": "Ermittler",
+            "name": "Crewplay Ermittler",
+            "resource": "CPErmittlerSuit.png",
+            "climbresource": "CPErmittlerBack.png",
+            "reshasha": "8d19e4b3d0339a35c11b6e17b7382429",
+            "reshashc": "392cf837be5e4cdaaf8ad0af5708c511"
+        },
+        {
+            "key": "Gangster",
+            "name": "Crewplay Gangster",
+            "resource": "CPGangsterSuit.png",
+            "climbresource": "CPGangsterBack.png",
+            "reshasha": "a05e31902bad598539784e00c4022b84",
+            "reshashc": "3c8970181fe4fe13919e34567c56425b"
+        },
+        {
+            "key": "Butler",
+            "name": "Crewplay Butler",
+            "resource": "CPButlerSuit.png",
+            "climbresource": "CPButlerBack.png",
+            "reshasha": "8438ae75da199c90b28f548b02be34e6",
+            "reshashc": "67d0571bdaa03984d860de2cd4f6d06c"
+        },
+        {
+            "key": "Sprayer",
+            "name": "Crewplay Sprayer",
+            "resource": "CPSprayerSuit.png",
+            "climbresource": "CPSprayerBack.png",
+            "reshasha": "58053e00cdeaf9352148027d17d90fc2",
+            "reshashc": "53671bb7e2af99f05f8d8fdf4ff6a833"
+        },
+        {
+            "key": "Captain",
+            "name": "Crewplay Kapitän",
+            "resource": "CPCaptainSuit.png",
+            "climbresource": "CPCaptainBack.png",
+            "reshasha": "ec413824ea1fc3ab92a4dd4a272eb440",
+            "reshashc": "65b45d2db11eb9db6f93f0a84bcade31"
+        },
+        {
+            "key": "Crewplay",
+            "name": "Crewplay Kutte",
+            "resource": "CPCrewplaySuit.png",
+            "climbresource": "CPCrewplayBack.png",
+            "reshasha": "69e57d893f120d84f664f1542985ec5c",
+            "reshashc": "7aadac5284f644959ba57d6ec73858ac"
+        },
+        {
+            "key": "GentlemanLoid",
+            "name": "Crewplay Gentleman Loid",
+            "resource": "CPGentlemanLoidSuit.png",
+            "climbresource": "CPGentlemanLoidBack.png",
+            "reshasha": "f3bdf96335185c755d0dd60c7ebbad59",
+            "reshashc": "14e958f16b1f5e5f4486bd271e6dc141"
         }
     ]
-
 }
