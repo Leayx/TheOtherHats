@@ -4838,7 +4838,7 @@
             "name": "Crewplay Draco Malfoy",
             "resource": "CPDracoMalfoySuit.png",
             "climbresource": "CPDracoMalfoyBack.png",
-            "reshasha": "8bc83e40fc289920ac8305bbddd1bea8",
+            "reshasha": "e088af2f8f2e9c5b92351c2fb69c3f17",
             "reshashc": "d6efaa9c4cfde40f02d48cb634e2fd51"
         },
         {
@@ -4846,7 +4846,7 @@
             "name": "Crewplay Albus Dumbledore",
             "resource": "CPAlbusDumbledoreSuit.png",
             "climbresource": "CPAlbusDumbledoreBack.png",
-            "reshasha": "985ea8134d46b4810bd0714b6c6188cc",
+            "reshasha": "f9422d3a998a38cab5dd474e086c8d03",
             "reshashc": "6435b6ed6a320e8173a28fdd7ea536d4"
         },
         {
@@ -4854,7 +4854,7 @@
             "name": "Crewplay Severus Snape",
             "resource": "CPSeverusSnapeSuit.png",
             "climbresource": "CPSeverusSnapeBack.png",
-            "reshasha": "fa22f3cc958a997c77f9c01772b80e17",
+            "reshasha": "66c24337939f91d8b190c301db70b885",
             "reshashc": "89f7cb7d1eba2481fb72b1cefc96a8b3"
         },
         {
@@ -4862,7 +4862,7 @@
             "name": "Crewplay Lord Voldemort",
             "resource": "CPLordVoldemortSuit.png",
             "climbresource": "CPLordVoldemortBack.png",
-            "reshasha": "24df21f2d3aa246e788b18e75e597251",
+            "reshasha": "958bb39df52a5d08321aa654ead519c5",
             "reshashc": "6fa1b89ba1f402a146292988b9c960ab"
         }
     ]
