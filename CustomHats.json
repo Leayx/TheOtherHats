@@ -4695,8 +4695,8 @@
             "package": "Crewplay",
             "resource": "CPAlbusDumbledore.png",
             "climbresource": "CPAlbusDumbledore_climb.png",
-            "reshasha": "43d2ab879afb62783ff89d154036d4d6",
-            "reshashc": "b6966288d78be2bc1fa94b745bb2ddb2"
+            "reshasha": "d2d473971e5b5afac9220ff7a1220efb",
+            "reshashc": "32f546e319a4dc6e3433e275321ff2db"
         },
         {
             "author": "Crewplay",
@@ -4715,7 +4715,7 @@
             "package": "Crewplay",
             "resource": "CPLordVoldemort.png",
             "climbresource": "CPLordVoldemort_climb.png",
-            "reshasha": "1916c89de759c41c8b181ab2a5035a93",
+            "reshasha": "7cded4ae8d4cc52911b31edea0313088",
             "reshashc": "2d4b503501a40c84150581a0d33042b1"
         }
    
@@ -4846,15 +4846,15 @@
             "name": "Crewplay Albus Dumbledore",
             "resource": "CPAlbusDumbledoreSuit.png",
             "climbresource": "CPAlbusDumbledoreBack.png",
-            "reshasha": "70f439be431f906afd2a6afb47ec6316",
-            "reshashc": "fb1b0fc513d743e0fb5c0efbf658eeca"
+            "reshasha": "985ea8134d46b4810bd0714b6c6188cc",
+            "reshashc": "6435b6ed6a320e8173a28fdd7ea536d4"
         },
         {
             "key": "SeverusSnape",
             "name": "Crewplay Severus Snape",
             "resource": "CPSeverusSnapeSuit.png",
             "climbresource": "CPSeverusSnapeBack.png",
-            "reshasha": "8271a96a1a935dcabfa0ce6705e89818",
+            "reshasha": "fa22f3cc958a997c77f9c01772b80e17",
             "reshashc": "89f7cb7d1eba2481fb72b1cefc96a8b3"
         },
         {
@@ -4862,7 +4862,7 @@
             "name": "Crewplay Lord Voldemort",
             "resource": "CPLordVoldemortSuit.png",
             "climbresource": "CPLordVoldemortBack.png",
-            "reshasha": "6be3f1a4d266983f57214788c8b1ea91",
+            "reshasha": "24df21f2d3aa246e788b18e75e597251",
             "reshashc": "6fa1b89ba1f402a146292988b9c960ab"
         }
     ]
