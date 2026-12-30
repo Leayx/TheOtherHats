@@ -5222,6 +5222,34 @@
             "climbresource": "CPLordVoldemortBack.png",
             "reshasha": "1a534a2bfea69d29498122d590403e62",
             "reshashc": "6fa1b89ba1f402a146292988b9c960ab"
+        },
+        {
+            "key": "Bochum",
+            "name": "Crewplay Bochum Fußballtrikot",
+            "author": "Crewplay",
+            "package": "Crewplay",
+            "skinOnly": true,
+            "tags": [
+                "bochum",
+                "vfl",
+                "vfl bochum",
+                "fußball",
+                "fussball",
+                "fußballtrikot",
+                "fussballtrikot",
+                "trikot",
+                "jersey",
+                "football",
+                "soccer",
+                "sport",
+                "regenbogen",
+                "10",
+                "among us"
+            ],
+            "resource": "CPBochumSuit.png",
+            "climbresource": "CPBochumBack.png",
+            "reshasha": "b2e76f1e62e3e7ceead3b084ed68366e",
+            "reshashc": "6a5c83e635478b86b983e6cadba5ce37"
         }
     ]
 }
