@@ -4545,8 +4545,8 @@
             "package": "Crewplay",
             "resource": "CPDetektiv.png",
             "climbresource": "CPDetektiv_climb.png",
-            "reshasha": "164e1e5fe06533ffb70538ae482a5318",
-            "reshashc": "b02f86e8ba7b9b5aab8e8c617f9050ba"
+            "reshasha": "5bd4a0ea9ba654bfe51e7eebea281ead",
+            "reshashc": "fed220d40aa95213d7e7e8fef061fda5"
         },
         {
             "author": "Crewplay",
@@ -4555,8 +4555,8 @@
             "package": "Crewplay",
             "resource": "CPErmittler.png",
             "climbresource": "CPErmittler_climb.png",
-            "reshasha": "12ae9d95262e1effa4de446d6726aedf",
-            "reshashc": "7e6a4ac4964fb3568194bdbf239ead38"
+            "reshasha": "fc9923ee8d818e30c0ba4e71c6f2e11f",
+            "reshashc": "47931e102697264c09af5737e0de23eb"
         },
         {
             "author": "Crewplay",
@@ -4565,8 +4565,8 @@
             "package": "Crewplay",
             "resource": "CPGangster.png",
             "climbresource": "CPGangster_climb.png",
-            "reshasha": "272d80afcce28b4118297ce1264aca67",
-            "reshashc": "b9f81c359df4397396519b76858e5759"
+            "reshasha": "c79f502608b3b7ad0e1ea854e214e9a7",
+            "reshashc": "011aab2665a6cd7dfb7d71bf2446050d"
         },
         {
             "author": "Crewplay",
@@ -4575,8 +4575,8 @@
             "package": "Crewplay",
             "resource": "CPButler.png",
             "climbresource": "CPButler_climb.png",
-            "reshasha": "88311d26a0635fa079ece06645f5ed5a",
-            "reshashc": "00f6dcf3d55dcea3184002d45e427319"
+            "reshasha": "b645c495852897d283760cd9a8704663",
+            "reshashc": "9d9fbbed7f2914a2a859c28f780f1c15"
         },
         {
             "author": "Crewplay",
@@ -4585,8 +4585,8 @@
             "package": "Crewplay",
             "resource": "CPSprayer.png",
             "climbresource": "CPSprayer_climb.png",
-            "reshasha": "5998754da72296ecfc7b6ad358e372dc",
-            "reshashc": "0923ec3fea7448776a31356146173661"
+            "reshasha": "e129bb61267fbbd6e8f0fc80aba5fdf5",
+            "reshashc": "295812a49abce23ee0913325d08c0009"
         },
         {
             "author": "Crewplay",
@@ -4595,8 +4595,8 @@
             "package": "Crewplay",
             "resource": "CPCaptain.png",
             "climbresource": "CPCaptain_climb.png",
-            "reshasha": "a07f419c4729bf10f51d54d7a21ea246",
-            "reshashc": "628dd44d61dd9597d248b7abe618920c"
+            "reshasha": "56f84be479c5c5f85f34cb22d5d1b057",
+            "reshashc": "0c0790f4132345cba40f00a3fe281356"
         },
         {
             "author": "Crewplay",
@@ -4615,8 +4615,8 @@
             "package": "Crewplay",
             "resource": "CPGentlemanLoid.png",
             "climbresource": "CPGentlemanLoid_climb.png",
-            "reshasha": "0effc890641e1934a824bbbb628a3b19",
-            "reshashc": "2f930bf4c46f858a01b82cf4d93c2a0f"
+            "reshasha": "68176eb51ee61060044771d3b330fbe6",
+            "reshashc": "13eb8a59d43e8845c99a0de2b6f6484d"
         }
    
     ],
@@ -4626,48 +4626,48 @@
             "name": "Crewplay Detektiv",
             "resource": "CPDetektivSuit.png",
             "climbresource": "CPDetektivBack.png",
-            "reshasha": "42a70d610e0441d7c107408eb5f92779",
-            "reshashc": "2e432cd2db876f0c503e173ffbef614b"
+            "reshasha": "cdb5df4a808ad96475d0bf8bedddbd07",
+            "reshashc": "d47012bff5120372b7f4ae5b609c71ed"
         },
         {
             "key": "Ermittler",
             "name": "Crewplay Ermittler",
             "resource": "CPErmittlerSuit.png",
             "climbresource": "CPErmittlerBack.png",
-            "reshasha": "d824965120068b29c2fdf514688abf50",
-            "reshashc": "093f21edc2a53045a1a94784845d5125"
+            "reshasha": "e2f429b505541d5e8f6586b3a6ba6f34",
+            "reshashc": "fe81e2c9ff2d9cca0fc3568b4c29d78e"
         },
         {
             "key": "Gangster",
             "name": "Crewplay Gangster",
             "resource": "CPGangsterSuit.png",
             "climbresource": "CPGangsterBack.png",
-            "reshasha": "0b876f1d9361009f8bf7844301e6c589",
-            "reshashc": "cedeb6848703b2372ff575af8527358b"
+            "reshasha": "700fbd70f471d63aabfb25e2056b91e7",
+            "reshashc": "79a79e9a77f26b166cdd5aa1a4eaae66"
         },
         {
             "key": "Butler",
             "name": "Crewplay Butler",
             "resource": "CPButlerSuit.png",
             "climbresource": "CPButlerBack.png",
-            "reshasha": "8516a4e7c7aae26180d826c3b0c228e4",
-            "reshashc": "8e80246105f32d5cb530046b204fe034"
+            "reshasha": "2a9a66bce7079ad32ebeda54960fcbeb",
+            "reshashc": "b828cc382c435426bf3a304e7718fbe8"
         },
         {
             "key": "Sprayer",
             "name": "Crewplay Sprayer",
             "resource": "CPSprayerSuit.png",
             "climbresource": "CPSprayerBack.png",
-            "reshasha": "76b7fcc589f2f8cd971771e6caf42424",
-            "reshashc": "1e90ab091a1f7a9ef1a894f548bd0eab"
+            "reshasha": "11e74b1e0c12a4637687f173cb23fa08",
+            "reshashc": "a0a7d7e804e00b7bdf59e4459dcb9fbd"
         },
         {
             "key": "Captain",
             "name": "Crewplay Kapitän",
             "resource": "CPCaptainSuit.png",
             "climbresource": "CPCaptainBack.png",
-            "reshasha": "20225528dda4173f30e2e9fc0d555892",
-            "reshashc": "32709b436b11c68060fb13700f8e299b"
+            "reshasha": "ff911412747797276055fb1122225e94",
+            "reshashc": "7d88ecd125f382d9e352c3c0cc4219a5"
         },
         {
             "key": "Crewplay",
@@ -4682,8 +4682,8 @@
             "name": "Crewplay Gentleman Loid",
             "resource": "CPGentlemanLoidSuit.png",
             "climbresource": "CPGentlemanLoidBack.png",
-            "reshasha": "23bc1b28fe9ff6ce5c6c2e46e7069396",
-            "reshashc": "d8a86ed6ce38610216d15551c5c70f74"
+            "reshasha": "800d59249c122f71819f2f3b936c7c33",
+            "reshashc": "1c89969e65796958d343949c3d3622d6"
         }
     ]
 }
