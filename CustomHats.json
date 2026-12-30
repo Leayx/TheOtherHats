@@ -4625,8 +4625,8 @@
             "package": "Crewplay",
             "resource": "CPBatman.png",
             "climbresource": "CPBatman_climb.png",
-            "reshasha": "b578b45c201a865c9b05f0c0d14b85ab",
-            "reshashc": "692b9fb6d88da6592b8be3f1cb9312c7"
+            "reshasha": "64920c4afb89818f00394e2d54bec186",
+            "reshashc": "09a65bab95b2f7b627aed5327279b21d"
         },
         {
             "author": "Crewplay",
@@ -4635,8 +4635,8 @@
             "package": "Crewplay",
             "resource": "CPFlash.png",
             "climbresource": "CPFlash_climb.png",
-            "reshasha": "322951fb600931608e1e753dc7cfdc8e",
-            "reshashc": "6d15d8fdf82071c17cb16cf469c78461"
+            "reshasha": "38ed629922ecb516edd74a94c598b37f",
+            "reshashc": "e304289d3f02d7e33a7513e9c53cccbc"
         },
         {
             "author": "Crewplay",
@@ -4645,8 +4645,8 @@
             "package": "Crewplay",
             "resource": "CPSupergirl.png",
             "climbresource": "CPSupergirl_climb.png",
-            "reshasha": "5eb883c3db34f3790e4ac5839ae29d2a",
-            "reshashc": "d4f5fd7ad1590131f5c7b1384baa1b32"
+            "reshasha": "de2fe21678508756c264d2c11e47119a",
+            "reshashc": "a6cf0d342b7f98a779b51397a4dc658d"
         },
         {
             "author": "Crewplay",
@@ -4750,48 +4750,48 @@
             "name": "Crewplay Batman",
             "resource": "CPBatmanSuit.png",
             "climbresource": "CPBatmanBack.png",
-            "reshasha": "5e5fc2acc8ae67e4af486124fd052389",
-            "reshashc": "000c2cc32c49666c6ff1a2e6d4f21319"
+            "reshasha": "9977a02416e9676d85e0b0a9a5d014a4",
+            "reshashc": "735528f37de405172d3f5da0611070fe"
         },
         {
             "key": "Flash",
             "name": "Crewplay Flash",
             "resource": "CPFlashSuit.png",
             "climbresource": "CPFlashBack.png",
-            "reshasha": "367942ebd23bb288ee18069a82efa37b",
-            "reshashc": "e63c261d84f7b57dc2123a8d53251335"
+            "reshasha": "a4f1ddbb886e57d805ad953e844eaa81",
+            "reshashc": "0f020b227fe763a769370c20a593ae39"
         },
         {
             "key": "Supergirl",
             "name": "Crewplay Supergirl",
             "resource": "CPSupergirlSuit.png",
             "climbresource": "CPSupergirlBack.png",
-            "reshasha": "77e6ecd861cd7fd96323f1bc22c37a16",
-            "reshashc": "0099d9a1414ed0a026364314ad63dae9"
+            "reshasha": "908ca64e4a0b3e67f0fd57317ef43a5b",
+            "reshashc": "5a4793845ebc0e869cb03f2efb7a7fc7"
         },
         {
             "key": "Harry",
             "name": "Crewplay Harry",
             "resource": "CPHarrySuit.png",
             "climbresource": "CPHarryBack.png",
-            "reshasha": "07311bb8ec29a9841e8983888c9293bb",
-            "reshashc": "303460e4caccce3efc6c107a60aef595"
+            "reshasha": "5cc73ee026019a1852dbfde12c29f086",
+            "reshashc": "82ebdf9ece48ba3c9abc12f2e65c033f"
         },
         {
             "key": "Hermine",
             "name": "Crewplay Hermine",
             "resource": "CPHermineSuit.png",
             "climbresource": "CPHermineBack.png",
-            "reshasha": "0cc29fe6306125298cbbc13c062fa7eb",
-            "reshashc": "ede9557642e4cea68ada611e1ab17f8b"
+            "reshasha": "683cfdc364eb07660335a1ffe2a705a0",
+            "reshashc": "ea9775705e09e70c74a8789ce855bc75"
         },
         {
             "key": "Ron",
             "name": "Crewplay Ron",
             "resource": "CPRonSuit.png",
             "climbresource": "CPRonBack.png",
-            "reshasha": "db9925ce7f50afeb5e67feefb4bec0cb",
-            "reshashc": "be2a9f4ffa36951124b1c4d0d7945ba2"
+            "reshasha": "bb1c6375f15fc8084c51efbfd850e98f",
+            "reshashc": "a074ec307e637f3873d6d010d2192e1a"
         }
     ]
 }
